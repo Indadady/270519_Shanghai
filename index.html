@@ -32,8 +32,12 @@
         body { font-family: 'Noto Sans KR', sans-serif; background: #f8fafc; color: #1e293b; word-break: keep-all; }
         body.tm-secure-select { -webkit-user-select: none; user-select: none; }
         body.tm-secure-select input, body.tm-secure-select textarea { -webkit-user-select: text; user-select: text; }
-        .hero-bg { background: linear-gradient(rgba(15,23,42,.48), rgba(26,59,149,.75)), url('assets/images/hero.jpg'); background-size: cover; background-position: center 42%; background-attachment: fixed; }
+        .hero-bg { background: linear-gradient(rgba(15,23,42,.42), rgba(26,59,149,.68)), url('assets/images/hero.jpg'); background-size: cover; background-position: center 42%; background-attachment: fixed; }
         @media(max-width:768px){ .hero-bg { background-attachment: scroll; } }
+        .hero-org-badge { position: relative; display: inline-flex; align-items: center; justify-content: center; margin: 0 auto 1.15rem; padding: .2rem .4rem; background: transparent; }
+        .hero-org-badge::before { content: ""; position: absolute; inset: -22% -10%; background: radial-gradient(ellipse at center, rgba(8,16,40,.46) 0%, rgba(8,16,40,.2) 48%, transparent 74%); pointer-events: none; }
+        .hero-org-logo { position: relative; z-index: 1; display: block; height: 6.15rem; width: auto; max-width: min(88vw, 23rem); object-fit: contain; filter: drop-shadow(0 1px 0 rgba(8,16,40,.35)) drop-shadow(0 8px 18px rgba(0,0,0,.42)); }
+        @media(min-width:768px){ .hero-org-logo { height: 7.45rem; max-width: 27rem; } }
         #map-wrap { position: relative; z-index: 0; }
         #map { height: 440px; width: 100%; border-radius: 1rem; z-index: 10; }
         @media(min-width:1024px){ #map { height: 560px; } }
@@ -284,8 +288,10 @@
 
         <section id="home" class="hero-bg min-h-[72vh] flex items-center justify-center text-center px-4">
             <div class="text-white z-10 w-full max-w-4xl py-16">
-                <div class="flex justify-center mb-6">
-                    <img src="assets/images/nuac-logo.jpg" alt="민주평화통일자문회의" class="h-20 md:h-28 bg-white/95 rounded-3xl px-5 py-3 object-contain shadow-2xl">
+                <div class="flex justify-center">
+                    <div class="hero-org-badge">
+                        <img src="assets/images/nuac-logo-light.png" alt="민주평화통일자문회의" class="hero-org-logo">
+                    </div>
                 </div>
                 <h1 class="text-4xl md:text-6xl font-bold mb-5 font-[Nanum_Myeongjo] leading-tight">상해·항주·주가각<br><span class="text-blue-200">3박 4일</span></h1>
                 <div class="flex flex-wrap justify-center gap-2 mb-4">
@@ -293,7 +299,7 @@
                     <span class="bg-sky-600/90 border border-white/20 px-3 py-1.5 rounded-full text-xs font-bold">KE881 · KE890</span>
                     <span class="bg-black/45 border border-white/20 px-3 py-1.5 rounded-full text-xs font-bold">대한항공</span>
                 </div>
-                <p id="hero-date" class="text-base md:text-lg text-slate-100 font-medium bg-black/40 inline-block px-6 py-2.5 rounded-2xl backdrop-blur-sm border border-white/10">5월 19일~22일 · 푸동 가이드 미팅 · 노쇼핑·노옵션</p>
+                <p id="hero-date" class="text-base md:text-lg text-slate-100 font-medium bg-black/40 inline-block px-5 py-2.5 rounded-2xl backdrop-blur-sm border border-white/10 leading-relaxed">5월 19일~22일 · 푸동 가이드 미팅<br class="md:hidden">노쇼핑·노옵션</p>
                 <div class="mt-8"><a href="#highlights" class="text-white/80"><i class="fa-solid fa-chevron-down text-2xl"></i></a></div>
             </div>
         </section>
